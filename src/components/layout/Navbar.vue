@@ -7,10 +7,11 @@ defineProps<{ page: PageId }>()
 const emit = defineEmits<{ 'toggle-sidebar': [] }>()
 
 const titles: Record<PageId, string> = {
-  dashboard: 'Dashboard',
+  dashboard: 'Dashboard', 
   users: 'User Management',
   reports: 'Reports',
   settings: 'Settings',
+  test: 'Test'
 }
 </script>
 

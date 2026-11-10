@@ -1,4 +1,4 @@
-export type PageId = 'dashboard' | 'users' | 'reports' | 'settings'
+export type PageId = 'dashboard' | 'users' | 'reports' | 'settings' | 'test'
 
 export type Role = 'Admin' | 'Editor' | 'Viewer'
 export type Status = 'Active' | 'Inactive'

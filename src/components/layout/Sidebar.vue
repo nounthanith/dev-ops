@@ -9,11 +9,12 @@ const nav: { id: PageId; label: string; icon: string }[] = [
   { id: 'dashboard', label: 'Dashboard', icon: 'home' },
   { id: 'users', label: 'User Management', icon: 'users' },
   { id: 'reports', label: 'Reports', icon: 'chart' },
+  { id: 'test', label: 'Test', icon: 'chart' },
   { id: 'settings', label: 'Settings', icon: 'settings' },
 ]
 </script>
 
-<template>
+<template> 
   <aside
     class="fixed inset-y-0 left-0 z-40 flex w-64 flex-col bg-slate-900 transition-transform duration-200 lg:translate-x-0"
     :class="open ? 'translate-x-0' : '-translate-x-full'"
