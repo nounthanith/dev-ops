@@ -11,7 +11,7 @@ const titles: Record<PageId, string> = {
   users: 'User Management',
   reports: 'Reports',
   settings: 'Settings',
-  test: 'Test'
+  test: 'Test Page'
 }
 </script>
 

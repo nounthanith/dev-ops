@@ -6,6 +6,7 @@ import DashboardPage from './components/pages/DashboardPage.vue'
 import UsersPage from './components/pages/UsersPage.vue'
 import ReportsPage from './components/pages/ReportsPage.vue'
 import SettingsPage from './components/pages/SettingsPage.vue'
+import TestPage from './components/pages/TestPage.vue'
 import type { PageId } from './types'
 
 const page = ref<PageId>('dashboard')
@@ -35,6 +36,7 @@ function navigate(p: PageId) {
         <DashboardPage v-if="page === 'dashboard'" />
         <UsersPage v-else-if="page === 'users'" />
         <ReportsPage v-else-if="page === 'reports'" />
+        <TestPage v-else-if="page === 'test'" />
         <SettingsPage v-else />
       </main>
 

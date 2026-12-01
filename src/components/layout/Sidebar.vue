@@ -11,6 +11,7 @@ const nav: { id: PageId; label: string; icon: string }[] = [
   { id: 'reports', label: 'Reports', icon: 'chart' },
   { id: 'test', label: 'Test', icon: 'chart' },
   { id: 'settings', label: 'Settings', icon: 'settings' },
+  { id: 'test', label: 'Test Page', icon: 'flask' },
 ]
 </script>
 
