@@ -8,11 +8,10 @@ import type { Role, User } from '../../types'
 const inputCls =
   'w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100'
 
-const users = ref<User[]>(seedUsers)
+const users = ref<User[]>(seedUsers) 
 const search = ref('')
 const statusFilter = ref<'All' | User['status']>('All')
 const roleFilter = ref<'All' | Role>('All')
-
 const filtered = computed(() =>
   users.value.filter((u) => {
     const q = search.value.toLowerCase()
