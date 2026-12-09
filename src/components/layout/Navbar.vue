@@ -29,7 +29,6 @@ const titles: Record<PageId, string> = {
       <h1 class="text-lg font-semibold text-slate-800">{{ titles[page] }}</h1>
 
       <div class="ml-auto flex items-center gap-2 sm:gap-3">
-        <!-- Search -->
         <div class="relative hidden md:block">
           <Icon
             name="search"
