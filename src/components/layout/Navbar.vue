@@ -47,7 +47,7 @@ const titles: Record<PageId, string> = {
           <span class="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-rose-500 ring-2 ring-white"></span>
         </button>
 
-        <!-- Current user -->
+        <!-- Current User -->
         <div class="flex items-center gap-3 border-l border-slate-200 pl-3">
           <div
             class="flex h-9 w-9 items-center justify-center rounded-full bg-indigo-500 text-xs font-semibold text-white"
