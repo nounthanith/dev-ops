@@ -41,7 +41,7 @@ const titles: Record<PageId, string> = {
           />
         </div>
 
-        <!-- Notifications -->
+        <!-- Notifications test -->
         <button class="relative rounded-lg p-2 text-slate-500 hover:bg-slate-100">
           <Icon name="bell" class="h-5 w-5" />
           <span class="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-rose-500 ring-2 ring-white"></span>
